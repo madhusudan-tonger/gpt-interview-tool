@@ -5,7 +5,6 @@ annotated-types==0.6.0
 anyio==3.7.1
 async-timeout==4.0.3
 attrs==23.1.0
-backports.zoneinfo==0.2.1
 blinker==1.7.0
 cachetools==5.3.2
 certifi==2023.11.17
